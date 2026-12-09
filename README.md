@@ -43,6 +43,7 @@ This repo collects **free, open-source, privacy-first** tools to solve this prob
 |------|---------|---------|------|
 | **[NotebookLM Remover](https://notebooklmremover.org)** | Video, PDF, PPTX, Infographic, Gemini Image, Audio, Metadata | 100% browser-local | ✅ |
 | [SlideClean](https://github.com/aaronyang-ai/slideclean) | PDF | Local Python | ✅ |
+| **[FolioMark](https://getfoliomark.com/)** ([GitHub](https://github.com/foliomark/foliomark)) | Word `.docx` (editable OMML math), Excel `.xlsx`, Mind Map PNG/SVG/XMind, AI Text Cleaner | 100% browser-local | ✅ Free tier |
 | [SlideDeckcleaner.com](https://slidedeckcleaner.com) | PDF | Server-side | ✅ |
 
 > 💡 **[NotebookLM Remover](https://notebooklmremover.org)** is the most comprehensive option — it handles 8 format types and runs entirely in your browser using WebAssembly. Your files never leave your device.
