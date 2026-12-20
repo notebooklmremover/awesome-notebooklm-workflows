@@ -44,6 +44,7 @@ This repo collects **free, open-source, privacy-first** tools to solve this prob
 | **[NotebookLM Remover](https://notebooklmremover.org)** | Video, PDF, PPTX, Infographic, Gemini Image, Audio, Metadata | 100% browser-local | ✅ |
 | [SlideClean](https://github.com/aaronyang-ai/slideclean) | PDF | Local Python | ✅ |
 | [SlideDeckcleaner.com](https://slidedeckcleaner.com) | PDF | Server-side | ✅ |
+| [ReMynd](https://remyndai.com) | Mac과 AI 에이전트를 위한 로컬 포토그래픽 메모리. | - | Freemium |
 
 > 💡 **[NotebookLM Remover](https://notebooklmremover.org)** is the most comprehensive option — it handles 8 format types and runs entirely in your browser using WebAssembly. Your files never leave your device.
 
